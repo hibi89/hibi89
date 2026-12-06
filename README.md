@@ -16,16 +16,21 @@
 - **업무 자동화:** API·데이터 수집, 재시도·중복 방지, 감사 기록, 로컬 우선 실행
 - **실행과 검증:** 데모와 운영 환경의 차이를 명시하고 재현 가능한 테스트와 증거를 남김
 
-### 대표 프로젝트
+### 대표 실용 프로젝트
 
+실제 데이터 수집·실행 검증·상품 등록에 가까운 프로젝트를 우선 소개합니다. 테스트나 데모는 실고객 운영과 구분합니다.
+
+- **[공백상권 (Gongbaek Sanggwon)](https://github.com/hibi89/gongbaek-sanggwon)** — 공공데이터 기반 상권 분석 및 보고서 자동화. 전국 점포 약 277만 개, 247개 업종을 대상으로 반경별 점포 분포와 희소도를 분석하는 Python·n8n 기반 솔루션. 2026-10-16 복원 검증 기록: 테스트 53/53, 발행 게이트 10/10. 크몽 상품 등록은 본인 보고이며 실제 판매·납품 및 최신 운영 환경은 독립 확인되지 않았습니다. 수요·매출 예측 도구는 아닙니다.
+- **가상자산 시장 데이터 수집기** — 공개 거래소 API, SQLite, 증분 수집, 중복 방지 및 장애 복구. 2026-11-05 Windows Server CI 기록: 테스트 147/147, 3종 EXE/ZIP 독립 실행 및 소량 실 API 연결 검증. 소비자 PC와 장기 운영은 미검증이며 상용 이용 권리 확인 전 판매 보류.
+- **[Hackathon Command Center](https://github.com/hibi89/hackathon-command-center-2026)** — 개인 개발 프로젝트의 요구사항, 변경 이력 및 검증 근거를 GitHub 기반으로 관리하는 개발 자동화 체계. 운영 성과나 고객사 도입을 주장하지 않습니다.
+
+- **[OHORA Trend Catcher](https://github.com/hibi89/ohora-trend-catcher)** — Python·Meta Graph API·SQLite 기반 수집 및 감사 파이프라인. 저장소에 기록된 2026-10-18 로컬 스냅샷은 계정 294개 중 286개, 고유 게시물 1,330개이며 API 실패 8건이 기록되어 있습니다. 무인 수집 승인이나 365일 완전성은 확인되지 않았습니다.
+- **[AI Code Checker](https://github.com/hibi89/ai-code-checker)** — 오프라인 정적 검사와 보고서 생성. Python AST/패턴 분석 및 CI; 저장소 기록상 Python 3.11–3.15 CI와 외부 API 없는 실행 확인. 보안 전문가의 수동 감사나 고객 환경의 Windows 배포 검증을 뜻하지 않습니다.
 - **[Bid Owl](https://github.com/hibi89/Bid_Owl)** — 공공 입찰 공고를 위한 반응형 스크리닝 UI와 자격·증빙 확인 흐름. HTML/CSS/JavaScript, PWA. 기본 브랜치의 공개 데모는 교육용 샘플 데이터 기반이며 실제 공고 수집 서비스가 아닙니다. 별도 [MVP 브랜치](https://github.com/hibi89/Bid_Owl/tree/feature/bid-owl-v1-basic-mvp)는 Python·SQLite·CSV·Excel/PDF 흐름으로 개발 중이며, README에 전체 실행·Windows 배포 검증 미완료가 명시되어 있습니다.
 - **[n8n Reliability Lab](https://github.com/hibi89/self-hosted-n8n-reliability-lab)** — Docker Compose, n8n, PostgreSQL로 입력 오류, HTTP 502, 재시도, 멱등성, 오류 워크플로를 로컬 재현. 운영 환경의 SRE 경력을 의미하지 않습니다.
-- **[OHORA Trend Catcher](https://github.com/hibi89/ohora-trend-catcher)** — Python·Meta Graph API·SQLite 기반 수집 및 감사 파이프라인. 저장소에 기록된 2026-10-18 로컬 스냅샷은 계정 294개 중 286개, 고유 게시물 1,330개이며 API 실패 8건이 기록되어 있습니다. 무인 수집 승인이나 365일 완전성은 확인되지 않았습니다.
 - **[AI AutoML Analyst](https://github.com/hibi89/AI_AutoML_Analyst)** — CSV 프로파일링, 분류·회귀 모델 비교, 교차검증, Markdown/JSON 리포트. Python, pandas, scikit-learn, FastAPI. 공개 README에서 호스팅 배포나 구체적인 테스트 통계는 확인되지 않습니다.
-- **[AI Code Checker](https://github.com/hibi89/ai-code-checker)** — 오프라인 정적 검사와 보고서 생성. Python AST/패턴 분석 및 CI; 저장소 기록상 Python 3.11–3.15 CI와 외부 API 없는 실행 확인. 보안 전문가의 수동 감사나 고객 환경의 Windows 배포 검증을 뜻하지 않습니다.
-- **[WORKNOVA — PayPal AI Hackathon](https://github.com/hibi89/hibi89-paypal-ai-hackathon/tree/lead/paypal)** — 사람 승인 기반 AI 업무·서비스 거래 개념, Node.js·SQLite. 해당 공개 브랜치의 Actions 기록(2026-11-11)은 Node 테스트 1,319/1,319 및 브라우저 E2E를 통과했습니다. 합성 데이터 데모이며 실제 PayPal 거래·운영 서비스·공식 출품 또는 수상은 확인되지 않았습니다.
 
-### 자체 기획 AX 시스템 — 목표, 구현 범위와 기술적 한계
+### 장기 연구개발 및 출시 준비 — 목표, 구현 범위와 기술적 한계
 
 아래는 제 개인 기획을 바탕으로 생성형 AI 개발 도구를 활용해 설계·구현한 연구개발 프로젝트입니다. 목표 아키텍처와 실제 코드·검증 범위를 분리합니다. 보류는 포기나 상용 완성을 뜻하지 않습니다.
 
@@ -40,7 +45,13 @@
 
 **본인 역할:** 문제 정의, 요구사항·수용조건 설정, 기술 조사·선정, 아키텍처 의사결정, AI 보조 구현 관리, 테스트 근거 검토 및 제품화 기획. 모든 코드를 수작업으로 작성했다는 의미는 아닙니다.
 
+### 향후 방향 — AX 대중화와 통합 생태계
+
+GitHub Trending의 오픈소스 기술과 [arXiv 연구 동향](https://github.com/hibi89/hackathon-command-center-2026/tree/kmong-productization/docs/arxiv)을 지속 조사하고, 활용 권리와 기술 적합성을 확인한 뒤 기존 모듈과 조합해 실용 솔루션을 개발할 계획입니다. 단기 목표는 데이터 분석·업무 자동화·웹 진단·품질 검증 도구의 완성과 상품화이며, 장기 목표는 AI 에이전트, 워크플로 실행, 데이터 관리, 검증·보안, 사용자 인터페이스를 연결하는 AX 생태계 구축 도구입니다. 개인과 기업이 AI를 쉽고 합리적인 비용으로 활용할 수 있도록 AX 대중화에 기여하고 싶습니다. 계획은 출시 실적이 아닙니다.
+
 ### 해커톤·프로토타입 기록
+
+- **[WORKNOVA — PayPal AI Hackathon](https://github.com/hibi89/hibi89-paypal-ai-hackathon/tree/lead/paypal)** — 사람 승인 기반 AI 업무·서비스 거래 개념, Node.js·SQLite. 해당 공개 브랜치의 Actions 기록(2026-11-11)은 Node 테스트 1,319/1,319 및 브라우저 E2E를 통과했습니다. 합성 데이터 데모이며 실제 PayPal 거래·운영 서비스·공식 출품 또는 수상은 확인되지 않았습니다.
 
 - **PayPal AI Hackathon — WORKNOVA:** 합성 데이터와 오프라인 브라우저 시뮬레이션. 공개 시연 영상은 아래 링크. 실제 PayPal/Gemini 연동이나 수상·출품은 주장하지 않습니다.
 - **[UGREEN NAS AI Hackathon — FlowPilot](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen):** 자연어 목표를 계획·근거 단계로 변환하는 Python CLI 프로토타입. [`lead/ugreen` 브랜치](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen)의 공개 Actions 기록(2026-10-28)은 486/486 테스트 통과. Round 1 제출은 본인 보고이며 접수증은 독립 확인되지 않았습니다. 실제 UGREEN NAS/UGOS 검증과 수상은 확인되지 않았으며 영상은 콘셉트 프리뷰입니다.
@@ -70,16 +81,19 @@ This portfolio documents **independent R&D and hackathon projects**, not formal 
 - **Workflow automation:** APIs, data pipelines, retries, idempotency, audit trails, and local-first execution.
 - **Delivery:** Keep demos distinct from production and record reproducible checks.
 
-### Selected work
+### Selected practical projects
 
+- **[Gongbaek Sanggwon](https://github.com/hibi89/gongbaek-sanggwon)** — Public-data retail density analysis and report automation, covering approximately 2.77 million stores and 247 categories. Python/n8n; recorded 53/53 tests and 10/10 publication-gate scenarios (October 16, 2026). Kmong listing is owner-reported; sales, delivery and current production operation are unverified. Not a demand or revenue prediction tool.
+- **Crypto market data collector** — Public exchange APIs, SQLite, incremental collection, deduplication and recovery. Windows Server CI records 147/147 tests, three EXE/ZIP variants and small live API checks (November 5, 2026). Consumer-device and long-running acceptance are pending; commercial distribution is on hold pending rights clearance.
+- **[Hackathon Command Center](https://github.com/hibi89/hackathon-command-center-2026)** — GitHub-based management of requirements, changes and verification evidence for personal development projects. No claim of enterprise adoption.
+
+- **[OHORA Trend Catcher](https://github.com/hibi89/ohora-trend-catcher)** — Python, Meta Graph API, and SQLite collection/audit pipeline. Its README records a local snapshot on 2026-10-18: 286 of 294 accounts, 1,330 unique posts, and 8 API failures. Unattended collection approval and 365-day completeness are unverified.
+- **[AI Code Checker](https://github.com/hibi89/ai-code-checker)** — Offline static checks and reports using Python AST/pattern analysis. The repository records CI on Python 3.11–3.15 and an external-API-free run. It is not a human security audit or verified customer Windows release.
 - **[Bid Owl](https://github.com/hibi89/Bid_Owl)** — Responsive public-bid screening UI and qualification/evidence flow. HTML/CSS/JavaScript, PWA. The default-branch demo uses educational sample data. A separate [MVP branch](https://github.com/hibi89/Bid_Owl/tree/feature/bid-owl-v1-basic-mvp) uses Python, SQLite, CSV, and Excel/PDF workflows; full-run and Windows release validation are still marked incomplete.
 - **[n8n Reliability Lab](https://github.com/hibi89/self-hosted-n8n-reliability-lab)** — Local Docker Compose lab for n8n/PostgreSQL, covering invalid input, HTTP 502, retries, idempotency, and error workflows. This is not production SRE experience.
-- **[OHORA Trend Catcher](https://github.com/hibi89/ohora-trend-catcher)** — Python, Meta Graph API, and SQLite collection/audit pipeline. Its README records a local snapshot on 2026-10-18: 286 of 294 accounts, 1,330 unique posts, and 8 API failures. Unattended collection approval and 365-day completeness are unverified.
 - **[AI AutoML Analyst](https://github.com/hibi89/AI_AutoML_Analyst)** — CSV profiling, classification/regression comparisons, cross-validation, and Markdown/JSON reports. Python, pandas, scikit-learn, FastAPI. No hosted deployment or specific test totals are documented in the public README.
-- **[AI Code Checker](https://github.com/hibi89/ai-code-checker)** — Offline static checks and reports using Python AST/pattern analysis. The repository records CI on Python 3.11–3.15 and an external-API-free run. It is not a human security audit or verified customer Windows release.
-- **[WORKNOVA — PayPal AI Hackathon](https://github.com/hibi89/hibi89-paypal-ai-hackathon/tree/lead/paypal)** — Human-approved AI commerce concept using Node.js and SQLite. The public branch records 1,319/1,319 Node tests and browser E2E in Actions (2026-11-11). It is a synthetic-data offline demo; no real PayPal transactions, production service, official submission, or award is verified.
 
-### Independent AX R&D — target, evidence and limitations
+### Long-term R&D and product candidates — target, evidence and limitations
 
 - **HAE (Humanized Automation Ecosystem):** Target: natural-language task intake, approval, workflow execution, audit and data management. Separate local Python MVP records exist; full integration of HAE, Lightning Azent (LA), SOVIA Sovereign and DBVORA is not verified.
 - **EAI (Ecosystem Artificial Intelligence):** Local-first planning and evidence-review system. Desktop UI, SQLite and development Windows package; recorded Linux and Windows Server CI on November 20, 2026. Physical-user-device testing, live external execution and independent security acceptance remain incomplete. The new portfolio name has not yet been propagated to the source repository.
@@ -88,7 +102,13 @@ This portfolio documents **independent R&D and hackathon projects**, not formal 
 
 My role includes problem definition, requirements, technical selection, architecture decisions, AI-assisted implementation management and evidence review. Target designs, tested prototypes and production delivery are distinct.
 
+### Roadmap — making AX accessible
+
+I intend to keep exploring GitHub Trending and arXiv research, assess licensing and suitability, and combine open-source technologies with independently developed modules. My near-term focus is practical data analysis, workflow automation, web diagnostics and quality assurance tools. My long-term goal is a toolkit for building an integrated AX ecosystem connecting AI agents, workflow execution, data management, verification, security and user interfaces, making AI transformation accessible and affordable for individuals and businesses. These are future goals, not released products.
+
 ### Hackathon prototypes
+
+- **[WORKNOVA — PayPal AI Hackathon](https://github.com/hibi89/hibi89-paypal-ai-hackathon/tree/lead/paypal)** — Human-approved AI commerce concept using Node.js and SQLite. The public branch records 1,319/1,319 Node tests and browser E2E in Actions (2026-11-11). It is a synthetic-data offline demo; no real PayPal transactions, production service, official submission, or award is verified.
 
 - **PayPal AI Hackathon — WORKNOVA:** Offline browser simulation with synthetic data. No live PayPal/Gemini integration or verified award/submission.
 - **[UGREEN NAS AI Hackathon — FlowPilot](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen):** Python CLI prototype for turning natural-language goals into plans and evidence steps. The public [`lead/ugreen` branch](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen) records 486/486 tests in Actions (2026-10-28). Round 1 submission is owner-reported; receipt, live UGREEN NAS/UGOS execution and award are not independently verified. The video is a concept preview.
