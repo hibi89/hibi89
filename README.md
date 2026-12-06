@@ -25,12 +25,27 @@
 - **[AI Code Checker](https://github.com/hibi89/ai-code-checker)** — 오프라인 정적 검사와 보고서 생성. Python AST/패턴 분석 및 CI; 저장소 기록상 Python 3.11–3.15 CI와 외부 API 없는 실행 확인. 보안 전문가의 수동 감사나 고객 환경의 Windows 배포 검증을 뜻하지 않습니다.
 - **[WORKNOVA — PayPal AI Hackathon](https://github.com/hibi89/hibi89-paypal-ai-hackathon/tree/lead/paypal)** — 사람 승인 기반 AI 업무·서비스 거래 개념, Node.js·SQLite. 해당 공개 브랜치의 Actions 기록(2026-11-11)은 Node 테스트 1,319/1,319 및 브라우저 E2E를 통과했습니다. 합성 데이터 데모이며 실제 PayPal 거래·운영 서비스·공식 출품 또는 수상은 확인되지 않았습니다.
 
+### 자체 기획 AX 시스템 — 목표, 구현 범위와 기술적 한계
+
+아래는 제 개인 기획을 바탕으로 생성형 AI 개발 도구를 활용해 설계·구현한 연구개발 프로젝트입니다. 목표 아키텍처와 실제 코드·검증 범위를 분리합니다. 보류는 포기나 상용 완성을 뜻하지 않습니다.
+
+| 프로젝트 | 최종 목표 | 실제 구현·검증 기록 | 남은 과제 / 보류 이유 |
+| --- | --- | --- | --- |
+| [HAE — Humanized Automation Ecosystem](https://github.com/hibi89/HAE) | 자연어 요청부터 승인, 실행, 감사, 데이터 관리까지 연결하는 업무 자동화 생태계 | 별도 MVP 브랜치의 로컬 Python 프로토타입 및 테스트 기록; 4개 구성요소 전체 통합은 미검증 | 실제 업무 API 연동, 권한 검증, 통합 실행 및 복구 검증 |
+| [EAI — Ecosystem Artificial Intelligence](https://github.com/hibi89/EAI) | 로컬 우선 AI 문제 분석·계획·근거 검토와 승인 기반 실행 지원 | 계획 검토, SQLite 기록, 데스크톱 UI 및 개발용 Windows 패키지. [2026-11-20 CI](https://github.com/hibi89/EAI/actions/runs/44571052800): Linux 1,177 PASS/21 SKIP; [Windows Server](https://github.com/hibi89/EAI/actions/runs/44571052880) 1,197 PASS/1 SKIP | 실사용 PC, 실제 외부 실행, 독립 보안 검증 미완료. 신규 명칭은 포트폴리오 표기이며 원본 저장소의 기존 명칭 변경은 별도 작업 |
+| [MLA — My Local AI](https://github.com/hibi89/my_local_ai) | 로컬 LLM으로 개발 계획·작업 관리·코드 생성 및 검증을 연결하여 외부 AI 비용 의존을 줄이는 시스템 | 작업 큐, 자원 모니터링, 저메모리 모델 라우팅, SQLite 기록 및 Windows 개발용 EXE. [2026-11-21 Windows CI](https://github.com/hibi89/my_local_ai/actions/runs/44809065514) 성공 기록 | 개발 환경 GTX 1050 Ti 4GB VRAM의 제약 및 안전한 자동 실행의 기술적 난제. 실제 PC 장시간·실모델 E2E 및 보호 기능 검증 미완료. 성능 병목 수치 미측정 |
+| AX Web Inspector | 웹 오류·접근성·SEO·성능을 자동 진단하고 보고서를 제공하는 고객용 Windows 솔루션 | Chromium/Playwright/Lighthouse 진단 및 보고서 생성, Windows 개발용 EXE 검증 기록 | 최종 보안·통합 검증 및 출시 보류. 런타임 보안 업데이트 영향 확인 후 재검증 필요 |
+
+**HAE 목표 아키텍처(완성된 통합 제품이 아님):** HAE(자연어 요청·사용자 안내) + LA(Lightning Azent, 자체 워크플로 설계·실행 엔진) + SOVIA Sovereign(AI 권한·위험·행동 감사) + DBVORA(Database Visibility, Optimization, Recovery, Archiving; DB 관제·최적화·복구·보존). 각 구성요소의 구현과 통합 상태는 별개입니다.
+
+**본인 역할:** 문제 정의, 요구사항·수용조건 설정, 기술 조사·선정, 아키텍처 의사결정, AI 보조 구현 관리, 테스트 근거 검토 및 제품화 기획. 모든 코드를 수작업으로 작성했다는 의미는 아닙니다.
+
 ### 해커톤·프로토타입 기록
 
 - **PayPal AI Hackathon — WORKNOVA:** 합성 데이터와 오프라인 브라우저 시뮬레이션. 공개 시연 영상은 아래 링크. 실제 PayPal/Gemini 연동이나 수상·출품은 주장하지 않습니다.
-- **[UGREEN NAS AI Hackathon — FlowPilot](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen):** 자연어 목표를 계획·근거 단계로 변환하는 Python CLI 프로토타입. [`lead/ugreen` 브랜치](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen)의 공개 Actions 기록(2026-10-28)은 486/486 테스트 통과. 실제 UGREEN NAS/UGOS 실행, 공식 등록·출품·수상은 확인되지 않았으며 영상은 콘셉트 프리뷰입니다.
-- **[KIC AI Agent Competition — ProofInvest](https://github.com/hibi89/hibi89-kic-proofinvest):** 합성 금융 자료를 쓰는 투자 리서치·공시 검증 프로토타입. Python 표준 라이브러리 기반. README의 2026-10-24 기록에는 입력 게이트 67/67 통과가 적혀 있지만, 공식 출품·수상은 확인되지 않았습니다.
-- **[Atlassian Codegeist 2026 — HAE TrustFlow](https://github.com/hibi89/Atlassian_Codegeist2026):** Jira/Forge용 신뢰·승인 흐름의 설계 기준 저장소. P1/P2 검증은 실행되지 않았고, 설치 가능한 앱·실제 Jira 연동·배포·출품은 확인되지 않았습니다.
+- **[UGREEN NAS AI Hackathon — FlowPilot](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen):** 자연어 목표를 계획·근거 단계로 변환하는 Python CLI 프로토타입. [`lead/ugreen` 브랜치](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen)의 공개 Actions 기록(2026-10-28)은 486/486 테스트 통과. Round 1 제출은 본인 보고이며 접수증은 독립 확인되지 않았습니다. 실제 UGREEN NAS/UGOS 검증과 수상은 확인되지 않았으며 영상은 콘셉트 프리뷰입니다.
+- **[KIC AI Agent Competition — ProofInvest](https://github.com/hibi89/hibi89-kic-proofinvest):** 합성 금융 자료를 쓰는 투자 리서치·공시 검증 프로토타입. Python 표준 라이브러리 기반. README의 2026-10-24 기록에는 입력 게이트 67/67 통과가 적혀 있습니다. [개발 브랜치](https://github.com/hibi89/hibi89-kic-proofinvest/tree/lead/kic)는 후속 KUODRA 상품화 설계와 본인 보고 예선 제출을 기록하며, 공식 접수증·수상은 독립 확인되지 않았습니다.
+- **[Atlassian Codegeist 2026 — HAE TrustFlow](https://github.com/hibi89/Atlassian_Codegeist2026):** Jira/Forge용 신뢰·승인 흐름. [실제 개발 브랜치](https://github.com/hibi89/Atlassian_Codegeist2026/tree/feature/forge-p1)의 2026-12-03 [Actions](https://github.com/hibi89/Atlassian_Codegeist2026/actions/runs/47048967677) 기록은 200건 통과 및 로컬 Chrome 6개 시나리오·UI 빌드 성공을 보여줍니다. 전체 실환경 검증, 독립 감사 및 공식 제출은 확인되지 않았습니다.
 
 ### 데모와 시연
 
@@ -64,12 +79,21 @@ This portfolio documents **independent R&D and hackathon projects**, not formal 
 - **[AI Code Checker](https://github.com/hibi89/ai-code-checker)** — Offline static checks and reports using Python AST/pattern analysis. The repository records CI on Python 3.11–3.15 and an external-API-free run. It is not a human security audit or verified customer Windows release.
 - **[WORKNOVA — PayPal AI Hackathon](https://github.com/hibi89/hibi89-paypal-ai-hackathon/tree/lead/paypal)** — Human-approved AI commerce concept using Node.js and SQLite. The public branch records 1,319/1,319 Node tests and browser E2E in Actions (2026-11-11). It is a synthetic-data offline demo; no real PayPal transactions, production service, official submission, or award is verified.
 
+### Independent AX R&D — target, evidence and limitations
+
+- **HAE (Humanized Automation Ecosystem):** Target: natural-language task intake, approval, workflow execution, audit and data management. Separate local Python MVP records exist; full integration of HAE, Lightning Azent (LA), SOVIA Sovereign and DBVORA is not verified.
+- **EAI (Ecosystem Artificial Intelligence):** Local-first planning and evidence-review system. Desktop UI, SQLite and development Windows package; recorded Linux and Windows Server CI on November 20, 2026. Physical-user-device testing, live external execution and independent security acceptance remain incomplete. The new portfolio name has not yet been propagated to the source repository.
+- **MLA (My Local AI):** Target: local-LLM-assisted software development and verification. Queue, low-memory routing, resource monitoring, records and development Windows EXE are documented. The 4 GB GPU environment and safe execution constraints limit the project; long-duration real-device/model acceptance remains unverified; performance bottleneck measurements are unavailable.
+- **AX Web Inspector:** Web diagnostic and reporting prototype with Windows development builds; final runtime security and integration acceptance, customer deployment and commercial release are pending.
+
+My role includes problem definition, requirements, technical selection, architecture decisions, AI-assisted implementation management and evidence review. Target designs, tested prototypes and production delivery are distinct.
+
 ### Hackathon prototypes
 
 - **PayPal AI Hackathon — WORKNOVA:** Offline browser simulation with synthetic data. No live PayPal/Gemini integration or verified award/submission.
-- **[UGREEN NAS AI Hackathon — FlowPilot](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen):** Python CLI prototype for turning natural-language goals into plans and evidence steps. The public [`lead/ugreen` branch](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen) records 486/486 tests in Actions (2026-10-28). No UGREEN NAS/UGOS execution, official registration, submission, or award is verified; the video is a concept preview.
-- **[KIC AI Agent Competition — ProofInvest](https://github.com/hibi89/hibi89-kic-proofinvest):** Investment-research and disclosure-verification prototype using synthetic financial fixtures and Python's standard library. Its README records 67/67 input-gate checks (2026-10-24); no official submission or award is verified.
-- **[Atlassian Codegeist 2026 — HAE TrustFlow](https://github.com/hibi89/Atlassian_Codegeist2026):** Design-baseline repository for a Jira/Forge trust and approval flow. P1/P2 checks are not run; no installable app, live Jira integration, deployment, or submission is verified.
+- **[UGREEN NAS AI Hackathon — FlowPilot](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen):** Python CLI prototype for turning natural-language goals into plans and evidence steps. The public [`lead/ugreen` branch](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen) records 486/486 tests in Actions (2026-10-28). Round 1 submission is owner-reported; receipt, live UGREEN NAS/UGOS execution and award are not independently verified. The video is a concept preview.
+- **[KIC AI Agent Competition — ProofInvest](https://github.com/hibi89/hibi89-kic-proofinvest):** Investment-research and disclosure-verification prototype using synthetic financial fixtures and Python's standard library. Its README records 67/67 input-gate checks (2026-10-24). The [development branch](https://github.com/hibi89/hibi89-kic-proofinvest/tree/lead/kic) documents the subsequent KUODRA product design and owner-reported preliminary submission; receipt and award are not independently verified.
+- **[Atlassian Codegeist 2026 — HAE TrustFlow](https://github.com/hibi89/Atlassian_Codegeist2026):** Jira/Forge trust and approval flow. The [development branch](https://github.com/hibi89/Atlassian_Codegeist2026/tree/feature/forge-p1) records [200 passing tests, six local Chrome scenarios and UI builds](https://github.com/hibi89/Atlassian_Codegeist2026/actions/runs/47048967677) on December 3, 2026. Full live acceptance, independent audits and official submission are not verified.
 
 ### Demos
 
