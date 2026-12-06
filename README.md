@@ -1,4 +1,4 @@
-# Haein | AX Engineer Portfolio
+# AX Engineer Portfolio
 
 **AX Engineer · AI Agents · 업무 자동화 · Forward Deployed Engineering (FDE)**  
 업무 현장을 이해하고, 사람이 검토할 수 있는 AI·자동화 흐름을 설계해 실제 사용 맥락과 공개 가능한 근거로 검증합니다.
