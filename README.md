@@ -28,9 +28,9 @@
 ### 해커톤·프로토타입 기록
 
 - **PayPal AI Hackathon — WORKNOVA:** 합성 데이터와 오프라인 브라우저 시뮬레이션. 공개 시연 영상은 아래 링크. 실제 PayPal/Gemini 연동이나 수상·출품은 주장하지 않습니다.
-- **UGREEN NAS AI Hackathon — FlowPilot:** 자연어 목표를 계획·근거 단계로 변환하는 Python CLI 프로토타입. [`lead/ugreen` 브랜치](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen)의 공개 Actions 기록(2026-10-28)은 486/486 테스트 통과. 실제 UGREEN NAS/UGOS 실행, 공식 등록·출품·수상은 확인되지 않았으며 영상은 콘셉트 프리뷰입니다.
-- **KIC AI Agent Competition — ProofInvest:** 합성 금융 자료를 쓰는 투자 리서치·공시 검증 프로토타입. Python 표준 라이브러리 기반. README의 2026-10-24 기록에는 입력 게이트 67/67 통과가 적혀 있지만, 공식 출품·수상은 확인되지 않았습니다.
-- **Atlassian Codegeist 2026 — HAE TrustFlow:** Jira/Forge용 신뢰·승인 흐름의 설계 기준 저장소. P1/P2 검증은 실행되지 않았고, 설치 가능한 앱·실제 Jira 연동·배포·출품은 확인되지 않았습니다.
+- **[UGREEN NAS AI Hackathon — FlowPilot](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen):** 자연어 목표를 계획·근거 단계로 변환하는 Python CLI 프로토타입. [`lead/ugreen` 브랜치](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen)의 공개 Actions 기록(2026-10-28)은 486/486 테스트 통과. 실제 UGREEN NAS/UGOS 실행, 공식 등록·출품·수상은 확인되지 않았으며 영상은 콘셉트 프리뷰입니다.
+- **[KIC AI Agent Competition — ProofInvest](https://github.com/hibi89/hibi89-kic-proofinvest):** 합성 금융 자료를 쓰는 투자 리서치·공시 검증 프로토타입. Python 표준 라이브러리 기반. README의 2026-10-24 기록에는 입력 게이트 67/67 통과가 적혀 있지만, 공식 출품·수상은 확인되지 않았습니다.
+- **[Atlassian Codegeist 2026 — HAE TrustFlow](https://github.com/hibi89/Atlassian_Codegeist2026):** Jira/Forge용 신뢰·승인 흐름의 설계 기준 저장소. P1/P2 검증은 실행되지 않았고, 설치 가능한 앱·실제 Jira 연동·배포·출품은 확인되지 않았습니다.
 
 ### 데모와 시연
 
@@ -67,9 +67,9 @@ This portfolio documents **independent R&D and hackathon projects**, not formal 
 ### Hackathon prototypes
 
 - **PayPal AI Hackathon — WORKNOVA:** Offline browser simulation with synthetic data. No live PayPal/Gemini integration or verified award/submission.
-- **UGREEN NAS AI Hackathon — FlowPilot:** Python CLI prototype for turning natural-language goals into plans and evidence steps. The public [`lead/ugreen` branch](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen) records 486/486 tests in Actions (2026-10-28). No UGREEN NAS/UGOS execution, official registration, submission, or award is verified; the video is a concept preview.
-- **KIC AI Agent Competition — ProofInvest:** Investment-research and disclosure-verification prototype using synthetic financial fixtures and Python's standard library. Its README records 67/67 input-gate checks (2026-10-24); no official submission or award is verified.
-- **Atlassian Codegeist 2026 — HAE TrustFlow:** Design-baseline repository for a Jira/Forge trust and approval flow. P1/P2 checks are not run; no installable app, live Jira integration, deployment, or submission is verified.
+- **[UGREEN NAS AI Hackathon — FlowPilot](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen):** Python CLI prototype for turning natural-language goals into plans and evidence steps. The public [`lead/ugreen` branch](https://github.com/hibi89/hibi89-ugreen-nas-hackathon/tree/lead/ugreen) records 486/486 tests in Actions (2026-10-28). No UGREEN NAS/UGOS execution, official registration, submission, or award is verified; the video is a concept preview.
+- **[KIC AI Agent Competition — ProofInvest](https://github.com/hibi89/hibi89-kic-proofinvest):** Investment-research and disclosure-verification prototype using synthetic financial fixtures and Python's standard library. Its README records 67/67 input-gate checks (2026-10-24); no official submission or award is verified.
+- **[Atlassian Codegeist 2026 — HAE TrustFlow](https://github.com/hibi89/Atlassian_Codegeist2026):** Design-baseline repository for a Jira/Forge trust and approval flow. P1/P2 checks are not run; no installable app, live Jira integration, deployment, or submission is verified.
 
 ### Demos
 
