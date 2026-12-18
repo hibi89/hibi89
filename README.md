@@ -1,3 +1,5 @@
+<img align="right" width="148" height="148" src="./naon-together.gif" alt="게임하는 나온이에서 AI와 함께하는 나온이로 바뀌는 모습" />
+
 # AX Engineer Portfolio
 
 **AX Engineer · AI Agents · 업무 자동화 · Forward Deployed Engineering (FDE)**  
