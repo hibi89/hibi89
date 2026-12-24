@@ -6,7 +6,7 @@
 
 구매·입고·정산 데이터를 연결해 금액이 어긋난 이유를 찾고, AI가 업무를 처리할 때 사람이 다시 확인해야 할 지점을 설계합니다.
 
-[업무 도구 5개 체험하기](https://il-labs.pages.dev/#work) · [프로젝트 이력](https://hibi89.github.io/backend.html#history) · [영상·디자인](https://hibi89.github.io/) · [작업 문의](https://hibi89.github.io/backend.html#contact) · [English](#english)
+[업무 도구 5개 체험하기](https://il-labs.pages.dev/#work) · [프로젝트 이력](https://hibi89.github.io/backend.html#history) · [IL LABS Motion · 영상·디자인](https://il-labs-motion.pages.dev/) · [작업 문의](https://hibi89.github.io/backend.html#contact) · [English](#english)
 
 <br clear="right" />
 
@@ -58,4 +58,4 @@ I build tools for purchasing, reporting, and approval workflows. In the [IL LABS
 
 [Second Count](https://github.com/hibi89/second-count-voice) explores what happens when a caller corrects a quantity mid-conversation. [HAE TrustFlow](https://devpost.com/software/hae-trustflow) shows which Jira reviews need another look after a test result changes. [Watch the 84-second demo](https://www.youtube.com/watch?v=qrVIldPMJK8).
 
-[Project history](https://hibi89.github.io/backend.html?lang=en#history) · [Get in touch](https://hibi89.github.io/backend.html?lang=en#contact)
+[IL LABS Motion](https://il-labs-motion.pages.dev/) · [Project history](https://hibi89.github.io/backend.html?lang=en#history) · [Get in touch](https://hibi89.github.io/backend.html?lang=en#contact)
