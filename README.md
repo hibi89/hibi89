@@ -6,7 +6,7 @@
 
 구매·입고·정산 데이터를 연결해 금액이 어긋난 이유를 찾고, AI가 업무를 처리할 때 사람이 다시 확인해야 할 지점을 설계합니다.
 
-[업무 도구 5개 체험하기](https://il-labs.pages.dev/#work) · [프로젝트 이력](https://hibi89.github.io/backend.html#history) · [IL LABS Motion · 영상·디자인](https://il-labs-motion.pages.dev/) · [작업 문의](https://hibi89.github.io/backend.html#contact) · [English](#english)
+[업무 도구 5개 체험하기](https://il-labs.pages.dev/#work) · [프로젝트 이력](https://hibi89.github.io/backend.html#history) · [IL LABS Motion · 영상·디자인](https://il-labs-motion.pages.dev/) · [배지 8개](#badges) · [작업 문의](https://hibi89.github.io/backend.html#contact) · [English](#english)
 
 <br clear="right" />
 
@@ -52,10 +52,53 @@ PostgreSQL에 요청 ID를 먼저 기록해 중복 실행을 막습니다. 입�
 
 </details>
 
+## Badges
+
+<a href="https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues/131#issuecomment-8096035259"><img align="left" width="88" height="88" src="https://raw.githubusercontent.com/diagrid-labs/advent-of-workflow-leaderboard/71b2ba93a8a38e8823a445c2f9f4258d1711c089/diagrid-advent-of-workflow-2026-small.png" alt="Diagrid Advent of Workflow 2026 · Holopin · 12/12" /></a>
+
+**Diagrid · Advent of Workflow 2026**  
+Python과 Dapr로 워크플로 12개를 구현해 [모든 과제를 통과했습니다](https://github.com/diagrid-labs/advent-of-workflow-leaderboard#standings).
+
+[마지막 과제 코드](https://github.com/hibi89/advent-of-workflow/tree/main/challenge-12) · [운영자 리뷰](https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues/131#issuecomment-8096034494) · [Holopin 발급 기록](https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues/131#issuecomment-8096035259)
+
+<br clear="left" />
+
+<details>
+<summary>Kaggle 배지 3개와 Devpost 업적 4개 보기</summary>
+
+### Kaggle
+
+<p>
+  <a href="https://www.kaggle.com/progression/badges"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fb05e17f63f2eead904a1f04d05bb51a6%2FBadge.svg?generation=1727458564383731&amp;alt=media" width="48" height="48" alt="Kaggle · Competitor" title="Kaggle · Competitor" /></a>
+  <a href="https://www.kaggle.com/progression/badges"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F09e1f99bdf3222934ad7769409ec3f6d%2FBadge-26.svg?generation=1727468059623106&amp;alt=media" width="48" height="48" alt="Kaggle · Python Coder" title="Kaggle · Python Coder" /></a>
+  <a href="https://www.kaggle.com/progression/badges"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F1e4546d427340e1495b9ee02261e2dc6%2FBadge-34.svg?generation=1727468126171650&amp;alt=media" width="48" height="48" alt="Kaggle · Code Uploader" title="Kaggle · Code Uploader" /></a>
+</p>
+
+**Competitor** · **Python Coder** · **Code Uploader**  
+대회 제출, Python 노트북 작성과 업로드로 받은 배지입니다.
+
+[배지별 획득 조건](https://www.kaggle.com/progression/badges) · [CITYFIT 노트북](https://github.com/hibi89/Kaggle-GovTech-Match-AI-Hackathon-2026-2027/blob/main/CITYFIT.ipynb) · [Same Spot 노트북](https://github.com/hibi89/PetFinder.my-AI-Fur-Good-2026-2027/blob/main/Same-Spot.ipynb)
+
+### Devpost
+
+<p>
+  <a href="https://devpost.com/godls5898"><img src="https://d112y698adiu2z.cloudfront.net/photos/production/achievement_photos/000/905/552/datas/c1387e1971cd2d0e67200d956b460c07_large_silver.png" width="48" height="48" alt="Devpost · X Hackathons – Level 3 (Silver)" title="Devpost · X Hackathons – Level 3 (Silver)" /></a>
+  <a href="https://devpost.com/godls5898"><img src="https://d112y698adiu2z.cloudfront.net/photos/production/achievement_photos/001/087/222/datas/2a2cd5de90e8e74016c5e23d387b74e0_large.png" width="48" height="48" alt="Devpost · Generalist" title="Devpost · Generalist" /></a>
+  <a href="https://devpost.com/godls5898"><img src="https://d112y698adiu2z.cloudfront.net/photos/production/achievement_photos/000/905/551/datas/ceffdfce970ff3dfa4435ebc5fc7f33a_large.png" width="48" height="48" alt="Devpost · First online hackathon" title="Devpost · First online hackathon" /></a>
+  <a href="https://devpost.com/godls5898"><img src="https://d112y698adiu2z.cloudfront.net/photos/production/achievement_photos/001/087/220/datas/d431f7b4f3a71b2b35881ea755e24613_large.png" width="48" height="48" alt="Devpost · Welcome to Devpost" title="Devpost · Welcome to Devpost" /></a>
+</p>
+
+**X Hackathons – Level 3 (Silver)** · **Generalist** · **First online hackathon** · **Welcome to Devpost**  
+Silver는 여러 해커톤에 각각 다른 프로젝트를 제출해 받은 활동 등급입니다.
+
+[Devpost 출품작 보기](https://devpost.com/godls5898)
+
+</details>
+
 ## English
 
 I build tools for purchasing, reporting, and approval workflows. In the [IL LABS demos](https://il-labs.pages.dev/en/), you can trace a ₩120,000 invoice discrepancy back to five returned units or compare two versions of a company policy.
 
 [Second Count](https://github.com/hibi89/second-count-voice) explores what happens when a caller corrects a quantity mid-conversation. [HAE TrustFlow](https://devpost.com/software/hae-trustflow) shows which Jira reviews need another look after a test result changes. [Watch the 84-second demo](https://www.youtube.com/watch?v=qrVIldPMJK8).
 
-[IL LABS Motion](https://il-labs-motion.pages.dev/) · [Project history](https://hibi89.github.io/backend.html?lang=en#history) · [Get in touch](https://hibi89.github.io/backend.html?lang=en#contact)
+[IL LABS Motion](https://il-labs-motion.pages.dev/) · [Project history](https://hibi89.github.io/backend.html?lang=en#history) · [Badges](#badges) · [Get in touch](https://hibi89.github.io/backend.html?lang=en#contact)
