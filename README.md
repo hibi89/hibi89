@@ -54,7 +54,7 @@ PostgreSQL에 요청 ID를 먼저 기록해 중복 실행을 막습니다. 입�
 
 ## Badges
 
-<a href="https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues/131#issuecomment-8096035259"><img align="left" width="88" height="88" src="https://raw.githubusercontent.com/diagrid-labs/advent-of-workflow-leaderboard/71b2ba93a8a38e8823a445c2f9f4258d1711c089/diagrid-advent-of-workflow-2026-small.png" alt="Diagrid Advent of Workflow 2026 · Holopin · 12/12" /></a>
+<a href="https://www.holopin.io/userbadge/cmy4l7ilx0001l208ro1msjiv"><img align="left" width="88" height="88" src="https://raw.githubusercontent.com/diagrid-labs/advent-of-workflow-leaderboard/71b2ba93a8a38e8823a445c2f9f4258d1711c089/diagrid-advent-of-workflow-2026-small.png" alt="Diagrid Advent of Workflow 2026 · Holopin · 12/12" /></a>
 
 **Diagrid · Advent of Workflow 2026**  
 Python과 Dapr로 워크플로 12개를 구현해 [모든 과제를 통과했습니다](https://github.com/diagrid-labs/advent-of-workflow-leaderboard#standings).
