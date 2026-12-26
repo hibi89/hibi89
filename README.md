@@ -6,7 +6,7 @@
 
 구매·입고·정산 데이터를 연결해 금액이 어긋난 이유를 찾고, AI가 업무를 처리할 때 사람이 다시 확인해야 할 지점을 설계합니다.
 
-[업무 도구 5개 체험하기](https://il-labs.pages.dev/#work) · [프로젝트 이력](https://hibi89.github.io/backend.html#history) · [IL LABS Motion · 영상·디자인](https://il-labs-motion.pages.dev/) · [배지 8개](#badges) · [작업 문의](https://hibi89.github.io/backend.html#contact) · [English](#english)
+[업무 도구 5개 체험하기](https://il-labs.pages.dev/#work) · [프로젝트 이력](https://hibi89.github.io/backend.html#history) · [IL LABS Motion · 영상·디자인](https://il-labs-motion.pages.dev/) · [배지 9개](#badges) · [작업 문의](https://hibi89.github.io/backend.html#contact) · [English](#english)
 
 <br clear="right" />
 
@@ -64,7 +64,7 @@ Python과 Dapr로 워크플로 12개를 구현해 [모든 과제를 통과했습
 <br clear="left" />
 
 <details>
-<summary>Kaggle 배지 3개와 Devpost 업적 4개 보기</summary>
+<summary>Kaggle 배지 4개와 Devpost 업적 4개 보기</summary>
 
 ### Kaggle
 
@@ -72,10 +72,11 @@ Python과 Dapr로 워크플로 12개를 구현해 [모든 과제를 통과했습
   <a href="https://www.kaggle.com/progression/badges"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fb05e17f63f2eead904a1f04d05bb51a6%2FBadge.svg?generation=1727458564383731&amp;alt=media" width="48" height="48" alt="Kaggle · Competitor" title="Kaggle · Competitor" /></a>
   <a href="https://www.kaggle.com/progression/badges"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F09e1f99bdf3222934ad7769409ec3f6d%2FBadge-26.svg?generation=1727468059623106&amp;alt=media" width="48" height="48" alt="Kaggle · Python Coder" title="Kaggle · Python Coder" /></a>
   <a href="https://www.kaggle.com/progression/badges"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F1e4546d427340e1495b9ee02261e2dc6%2FBadge-34.svg?generation=1727468126171650&amp;alt=media" width="48" height="48" alt="Kaggle · Code Uploader" title="Kaggle · Code Uploader" /></a>
+  <a href="https://www.kaggle.com/progression/badges"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F10489106%2F8235ef48b7e37d36d6e081d112f303de%2FBadge-62.svg?generation=1758039755687969&amp;alt=media" width="48" height="48" alt="Kaggle Community Member" title="Kaggle Community Member" /></a>
 </p>
 
-**Competitor** · **Python Coder** · **Code Uploader**  
-대회 제출, Python 노트북 작성과 업로드로 받은 배지입니다.
+**Competitor** · **Python Coder** · **Code Uploader** · **Kaggle Community Member**  
+대회 제출, Python 노트북 작성과 업로드, 커뮤니티 참여로 받은 배지입니다.
 
 [배지별 획득 조건](https://www.kaggle.com/progression/badges) · [CITYFIT 노트북](https://github.com/hibi89/Kaggle-GovTech-Match-AI-Hackathon-2026-2027/blob/main/CITYFIT.ipynb) · [Same Spot 노트북](https://github.com/hibi89/PetFinder.my-AI-Fur-Good-2026-2027/blob/main/Same-Spot.ipynb)
 
