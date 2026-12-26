@@ -2,69 +2,79 @@
 
 # Haein Lee · IL LABS
 
-**AX Engineer · Backend & Workflow Automation**
+**Backend Engineer · AI Automation · Workflow Reliability**  
+🟢 **Available for freelance projects worldwide** · Based in South Korea (UTC+9)
 
-구매·입고·정산 데이터를 연결해 금액이 어긋난 이유를 찾고, AI가 업무를 처리할 때 사람이 다시 확인해야 할 지점을 설계합니다.
+I build tools that help teams catch duplicate orders, explain invoice discrepancies, and decide when an AI agent needs human approval.
 
-[업무 도구 5개 체험하기](https://il-labs.pages.dev/#work) · [프로젝트 이력](https://hibi89.github.io/backend.html#history) · [IL LABS Motion · 영상·디자인](https://il-labs-motion.pages.dev/) · [배지 9개](#badges) · [작업 문의](https://hibi89.github.io/backend.html#contact) · [English](#english)
+**[Discuss a project](https://il-labs.pages.dev/en/#contact)** · [LinkedIn](https://www.linkedin.com/in/haein-lee-68ab97456/) · [Try the demos](https://il-labs.pages.dev/en/) · [9 badges](#badges) · [한국어](#한국어)
 
 <br clear="right" />
 
-## 100개를 주문하고 100개를 청구받았는데, 왜 12만 원이 더 나왔을까?
+## One order. Two receipts.
 
-60개와 40개로 나눠 받은 뒤 5개를 반품했습니다. 실제로 남은 수량은 95개입니다. 개당 24,000원이니 청구서와 **120,000원** 차이가 납니다.
+A buyer approved **76 sensors**. The supplier recorded **152**. The first order went through, but its reply never arrived. On retry, one character changed in the request ID.
 
-[정산 검증 데모](https://il-labs.pages.dev/purchase/)에서 차액의 근거가 된 전표를 따라가 보세요. 같은 전표가 두 번 들어오면 계산을 멈추고 확인할 행을 표시합니다.
+In [TRACEBACK](https://github.com/hibi89/SOVIA-TRACEBACK), I used Sentry to trace the second purchase in a simulated order. Reusing the original ID and checking the supplier first both kept the order at 76 units. The difference was whether the agent had to submit it again.
 
-### IL LABS에서 직접 해볼 수 있는 일
+[Watch the 56-second story](https://youtu.be/VZV_Mg52H0k) · [Read the experiment](https://dev.to/yewfcjqxomln/134-tokens-two-tool-calls-twice-the-order-2fe2) · [Inspect the evidence](https://github.com/hibi89/SOVIA-TRACEBACK)
 
-가입 없이 예시 데이터로 시작할 수 있습니다.
+## What I can build for you
 
-| 업무 | 이렇게 해보세요 |
-| --- | --- |
-| [사내 규정 검색 · RuleLens](https://il-labs.pages.dev/knowledge/) | ‘재택’을 검색하고 11월판과 12월판의 허용 횟수를 비교해 보세요. |
-| [AI 실행 통제](https://il-labs.pages.dev/control/) | 승인 후 수량을 바꾸거나 응답이 끊겼을 때 장부를 확인해 보세요. |
-| [채널별 경영 보고](https://il-labs.pages.dev/report/) | 매출과 환불이 순매출에 미친 영향을 나눠 보고 CSV로 내려받으세요. |
-| [현장 음성 접수](https://il-labs.pages.dev/voice/) | “12개 말고 15개”처럼 수량을 정정하면 어떤 항목이 확인 대상으로 남는지 살펴보세요. |
+| Your problem | What I deliver | See it in action |
+| --- | --- | --- |
+| Webhooks arrive twice or time out | An n8n workflow with PostgreSQL duplicate checks, bounded retries and a failure log | [Run the lab](https://github.com/hibi89/self-hosted-n8n-reliability-lab) |
+| An invoice doesn't match the goods received | A reconciliation report that links the difference to individual receipts and returns | [Trace a ₩120,000 gap](https://il-labs.pages.dev/purchase/) |
+| An agent wants to act on an outdated approval | A check that sends changed requests back for review | [Try ActionGate](https://il-labs.pages.dev/control/) |
+| A booking update could invite someone to a cancelled class | A replay tool that finds a shortest failing subsequence in a booking scenario | [Try KEEPWORD](https://keepword-studio.amplify.app/) · [Code](https://github.com/hibi89/AWS-Amplify-Your-Ideas-2026-2027) |
 
-## 코드로 보는 세 가지 사례
+## Recent experiments
 
-**[Second Count](https://github.com/hibi89/second-count-voice) · 통화 중 말을 정정하면 이전 동의는 어떻게 될까?**  
-“24개가 더 왔어요”라는 말을 “같은 상자를 두 번 스캔했어요”로 정정하면 이전 제안을 취소합니다. 최신 제안을 다시 확인해야 검토 요청이 생성됩니다. Twilio ConversationRelay와 Node.js로 만든 모의 통화 시제품입니다.
+**[TWIN](https://github.com/hibi89/SOVIA-TWIN) · Why was a ₩20,000 return worth only ₩17,000?**  
+I tested three shipping rules across 37 synthetic return scenarios. The original rule underpaid in 26 cases. The proposed rule underpaid in none. [Watch the 54-second investigation](https://youtu.be/k8YSueAgh94) · [Compare the runs](https://github.com/hibi89/SOVIA-TWIN/blob/main/receipt.json)
 
-**[HAE TrustFlow for Jira](https://devpost.com/software/hae-trustflow) · 승인 다음 날 테스트가 실패했다면?**  
-Atlassian Codegeist 2026 개인 출품작입니다. Jira 이슈 두 개를 연결한 모의 실험에서 테스트 결과 하나를 바꾸자 검토 항목 22개 중 11개만 다시 확인할 대상으로 표시됐습니다. [84초 시연](https://www.youtube.com/watch?v=qrVIldPMJK8) · [제출 코드](https://github.com/hibi89/Atlassian_Codegeist2026/tree/143fe71ac32dd8bc2a4c2a42e9621fe13d952d6e)
+**[ONE QUESTION](https://github.com/hibi89/Future-AGI-Hacks-2026-2027) · How much should a customer have to repeat?**  
+A support agent checks which speaker already has a replacement on the way. Across 72 synthetic cases, the adaptive policy asked 166 fewer questions than a fixed script and made 42 more record reads. [Watch the walkthrough](https://youtu.be/r8jmOqUeifs)
 
-**[n8n Reliability Lab](https://github.com/hibi89/self-hosted-n8n-reliability-lab) · 같은 주문이 두 번 도착하면?**  
-PostgreSQL에 요청 ID를 먼저 기록해 중복 실행을 막습니다. 입력 누락과 외부 API 오류도 로컬에서 재현했습니다.
+These are independent demos and controlled tests with synthetic inputs. The numbers describe test runs. I use ChatGPT and Codex for implementation and debugging, and verify outcomes against the expected records.
 
 <details>
-<summary>데이터 분석, 미디어 도구와 개발 방식</summary>
+<summary>More work · voice, Jira, data and interactive apps</summary>
 
-- [공백상권](https://github.com/hibi89/gongbaek-sanggwon) — 주소 주변의 점포 분포를 247개 업종별로 비교해 PDF와 엑셀 보고서를 만듭니다.
-- [AutoML Studio · TRI 504 · Count Once](https://hibi89.github.io/backend.html#history) — 머신러닝 보고 자동화, 진로 탐색, 물류 검증 프로젝트를 소개합니다.
-- HIBI Voice와 HIBI Reference — 한국어 더빙이 원래 영상 구간을 넘는 곳을 찾고, 참고할 장면을 구간별로 관리합니다.
-- [AI Code Checker](https://github.com/hibi89/ai-code-checker) — 소스 코드를 외부로 보내지 않고 Python 코드를 점검하는 로컬 도구
-- [Proofline](https://github.com/hibi89/hibi89-paypal-ai-hackathon) — 첫 의뢰를 받으려는 프리랜서가 작업 능력을 보여주는 마켓플레이스 시제품
-- [Hackathon Command Center](https://github.com/hibi89/hackathon-command-center-2026) — 여러 프로젝트의 요구사항, 변경 이력과 테스트 근거를 관리하는 작업 공간
-
-문제를 정의하고 설계와 테스트 기준을 정합니다. 구현과 디버깅, 시각 자료 제작에는 ChatGPT와 Codex를 활용하고, 실제 실행 결과를 확인해 다음 버전에 반영합니다.
+- [Second Count](https://github.com/hibi89/second-count-voice) · A simulated Twilio call where correcting a quantity invalidates the previous proposal.
+- [HAE TrustFlow for Jira](https://devpost.com/software/hae-trustflow) · Find the reviews affected by a changed test result. [84-second video](https://www.youtube.com/watch?v=qrVIldPMJK8) · [Code](https://github.com/hibi89/Atlassian_Codegeist2026)
+- [AFTERIMAGE](https://github.com/hibi89/Diagrid-Advent-of-Workflow-2026/blob/main/REPORT.md) · Distinguish a duplicate shipment from a repeated observation.
+- [CITYFIT](https://github.com/hibi89/Kaggle-GovTech-Match-AI-Hackathon-2026-2027) · Test what happens when a city needs 201 reports and a free pilot covers 200.
+- [Same Spot](https://hibi89.github.io/PetFinder.my-AI-Fur-Good-2026-2027/) · Match pet poses in the browser while keeping photos on the device. [Code](https://github.com/hibi89/PetFinder.my-AI-Fur-Good-2026-2027)
+- [Project archive](https://hibi89.github.io/backend.html?lang=en#history) · [IL LABS Motion](https://il-labs-motion.pages.dev/)
 
 </details>
+
+## Start a project
+
+[Send a project brief](https://il-labs.pages.dev/en/#contact) with the tools you use, one example of what goes wrong, and the result you want. A made-up example is enough. Please leave out credentials and customer data.
+
+## 한국어
+
+**이해인 · IL LABS**　국내외 프리랜서 프로젝트를 받고 있습니다.
+
+같은 주문이 두 번 들어오거나, 반품한 수량이 청구서에 그대로 남거나, 승인 후에 요청 내용이 바뀌는 문제를 다룹니다. 현재 쓰는 도구와 오류 사례 한 가지, 원하는 처리 결과를 알려주세요. 실제 고객 자료 없이 가상 예시로 시작할 수 있습니다.
+
+[프로젝트 문의](https://il-labs.pages.dev/#contact) · [업무 도구 체험](https://il-labs.pages.dev/#work) · [전체 작업 이력](https://hibi89.github.io/backend.html#history)
 
 ## Badges
 
 <a href="https://www.holopin.io/userbadge/cmy4l7ilx0001l208ro1msjiv"><img align="left" width="88" height="88" src="https://raw.githubusercontent.com/diagrid-labs/advent-of-workflow-leaderboard/71b2ba93a8a38e8823a445c2f9f4258d1711c089/diagrid-advent-of-workflow-2026-small.png" alt="Diagrid Advent of Workflow 2026 · Holopin · 12/12" /></a>
 
 **Diagrid · Advent of Workflow 2026**  
-Python과 Dapr로 워크플로 12개를 구현해 [모든 과제를 통과했습니다](https://github.com/diagrid-labs/advent-of-workflow-leaderboard#standings).
+Built 12 workflows with Python and Dapr. [Passed all 12 challenges](https://github.com/diagrid-labs/advent-of-workflow-leaderboard#standings).
 
-[마지막 과제 코드](https://github.com/hibi89/advent-of-workflow/tree/main/challenge-12) · [운영자 리뷰](https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues/131#issuecomment-8096034494) · [Holopin 발급 기록](https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues/131#issuecomment-8096035259)
+[Final challenge](https://github.com/hibi89/advent-of-workflow/tree/main/challenge-12) · [Reviewer feedback](https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues/131#issuecomment-8096034494) · [Issuance record](https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues/131#issuecomment-8096035259)
 
 <br clear="left" />
 
 <details>
-<summary>Kaggle 배지 4개와 Devpost 업적 4개 보기</summary>
+<summary>View 4 Kaggle badges and 4 Devpost achievements</summary>
 
 ### Kaggle
 
@@ -76,9 +86,9 @@ Python과 Dapr로 워크플로 12개를 구현해 [모든 과제를 통과했습
 </p>
 
 **Competitor** · **Python Coder** · **Code Uploader** · **Kaggle Community Member**  
-대회 제출, Python 노트북 작성과 업로드, 커뮤니티 참여로 받은 배지입니다.
+Activity badges for participation and notebook work. [Kaggle profile](https://www.kaggle.com/illabshibi89)
 
-[배지별 획득 조건](https://www.kaggle.com/progression/badges) · [CITYFIT 노트북](https://github.com/hibi89/Kaggle-GovTech-Match-AI-Hackathon-2026-2027/blob/main/CITYFIT.ipynb) · [Same Spot 노트북](https://github.com/hibi89/PetFinder.my-AI-Fur-Good-2026-2027/blob/main/Same-Spot.ipynb)
+[Badge criteria](https://www.kaggle.com/progression/badges) · [CITYFIT notebook](https://github.com/hibi89/Kaggle-GovTech-Match-AI-Hackathon-2026-2027/blob/main/CITYFIT.ipynb) · [Same Spot notebook](https://github.com/hibi89/PetFinder.my-AI-Fur-Good-2026-2027/blob/main/Same-Spot.ipynb)
 
 ### Devpost
 
@@ -90,16 +100,8 @@ Python과 Dapr로 워크플로 12개를 구현해 [모든 과제를 통과했습
 </p>
 
 **X Hackathons – Level 3 (Silver)** · **Generalist** · **First online hackathon** · **Welcome to Devpost**  
-Silver는 여러 해커톤에 각각 다른 프로젝트를 제출해 받은 활동 등급입니다.
+Silver tracks eligible projects submitted to different hackathons.
 
-[Devpost 출품작 보기](https://devpost.com/godls5898)
+[Devpost portfolio](https://devpost.com/godls5898)
 
 </details>
-
-## English
-
-I build tools for purchasing, reporting, and approval workflows. In the [IL LABS demos](https://il-labs.pages.dev/en/), you can trace a ₩120,000 invoice discrepancy back to five returned units or compare two versions of a company policy.
-
-[Second Count](https://github.com/hibi89/second-count-voice) explores what happens when a caller corrects a quantity mid-conversation. [HAE TrustFlow](https://devpost.com/software/hae-trustflow) shows which Jira reviews need another look after a test result changes. [Watch the 84-second demo](https://www.youtube.com/watch?v=qrVIldPMJK8).
-
-[IL LABS Motion](https://il-labs-motion.pages.dev/) · [Project history](https://hibi89.github.io/backend.html?lang=en#history) · [Badges](#badges) · [Get in touch](https://hibi89.github.io/backend.html?lang=en#contact)
