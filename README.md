@@ -2,22 +2,48 @@
 
 # Haein Lee · IL LABS
 
-**Backend Engineer · AI Automation · Workflow Reliability**  
-🟢 **Available for freelance projects worldwide** · Based in South Korea (UTC+9)
+**AI Systems Architecture · Agent Reliability & Evaluation**  
+Busan, South Korea (UTC+9) · Open to engineering roles and freelance projects worldwide
 
-I build tools that help teams catch duplicate orders, explain invoice discrepancies, and decide when an AI agent needs human approval.
+I design and test workflows for AI agents. I study what happens when a tool times out, two agents disagree, or a human changes an instruction after approval.
 
-**[Discuss a project](https://il-labs.pages.dev/en/#contact)** · [LinkedIn](https://www.linkedin.com/in/haein-lee-68ab97456/) · [Try the demos](https://il-labs.pages.dev/en/) · [10 badges](#badges) · [한국어](#한국어)
+[**Try Count Once**](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/) · [Watch the demo · 1:52](https://youtu.be/EFlXSDw2gDw) · [Contact](https://il-labs.pages.dev/en/#contact) · [LinkedIn](https://www.linkedin.com/in/haein-lee-68ab97456/) · [한국어](#한국어) · [Badges](#badges)
 
 <br clear="right" />
 
-## One order. Two receipts.
+## Count Once · Would you sign for 100 laptops?
 
-A buyer approved **76 sensors**. The supplier recorded **152**. The first order went through, but its reply never arrived. On retry, one character changed in the request ID.
+Move laptop **035** from supplier A to B on the working copy. The total stays at 100. Every serial appears once. The receiving clerk still needs to know whose paperwork changed.
 
-In [TRACEBACK](https://github.com/hibi89/SOVIA-TRACEBACK), I used Sentry to trace the second purchase in a simulated order. Reusing the original ID and checking the supplier first both kept the order at 76 units. The difference was whether the agent had to submit it again.
+| Component | Decision |
+| --- | --- |
+| Reviewer | Routes the question to the auditor. A local classifier chooses which check runs first. Both checks always run. |
+| Auditor | Compares serial ranges and verifies each supplier’s signed report. A count-only policy can disagree without releasing the hold. |
+| Receiving clerk | Reviews drafts for A and B. If only B’s signature is from another order, only B gets a draft. Nothing is sent automatically. |
 
-[Watch the 56-second story](https://youtu.be/VZV_Mg52H0k) · [Read the experiment](https://dev.to/yewfcjqxomln/134-tokens-two-tool-calls-twice-the-order-2fe2) · [Inspect the evidence](https://github.com/hibi89/SOVIA-TRACEBACK)
+**Test result** · On 25 synthetic orders with two edits each, counting missed all 50 changes. Signature checks flagged all 50 and passed the 25 unchanged originals. Physical delivery still requires inspection.
+
+[Replay 035](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/receipt.html#v1/PO-1004/move/-1) · [Inspect the agent network](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/lens.html) · [Source](https://github.com/hibi89/Cognizant-Open-Agentic-Web-2027/tree/work/january/web) · [Devpost](https://devpost.com/software/count-once-hr4be1)
+
+## Reliability experiments
+
+| Failure | Design decision | Evidence |
+| --- | --- | --- |
+| **[TRACEBACK](https://github.com/hibi89/SOVIA-TRACEBACK)** · The supplier saved an order but the reply timed out. | Compare a changed retry key, the original key and a lookup before retrying. | Three Sentry traces show **152 / 76 / 76** units recorded for 76 approved. [Watch](https://youtu.be/VZV_Mg52H0k) · [Experiment](https://dev.to/yewfcjqxomln/134-tokens-two-tool-calls-twice-the-order-2fe2) |
+| **[LOWTIDE](https://github.com/hibi89/virtax-holiday-hackathon-2026-2027)** · A teammate protected a network after cleanup review. | Identify networks by full ID and recheck the entire plan before deleting anything. | The stale plan removed **0** networks. A fresh review removed one and kept two in the isolated lab. [Watch](https://youtu.be/AcK0cbGqd2g) |
+| **[SMAX](https://github.com/hibi89/SMAX/blob/cdefd717bdfe0aecd674828c38818fc497927d39/docs/autonomy/orders/VERIFY.md)** · A local reconciliation job stopped on record eight. | Save progress in batches and separate processing from review. | Restart processed **9** remaining records. All 14 were accounted for. A repeat scan processed **0**. [Test log · KO](https://github.com/hibi89/SMAX/blob/cdefd717bdfe0aecd674828c38818fc497927d39/docs/autonomy/orders/VERIFY.md) |
+| **[TWIN](https://github.com/hibi89/SOVIA-TWIN)** · A shipping rule reduced a refund by ₩3,000. | Compare three rules on isolated Fly Sprites copies and leave adoption to the owner. | Short refunds fell from **26 to 0** across 37 synthetic cases. [Results](https://github.com/hibi89/SOVIA-TWIN/blob/main/receipt.json) · [Watch](https://youtu.be/k8YSueAgh94) |
+
+## Research · When should a small model reuse a decision?
+
+[AXI](https://github.com/hibi89/AXI) explores when a local model can safely reuse a procedure and when it should stop. The prototype distinguishes incompatible inputs, damaged data and conflicting amounts. [Windows and Ubuntu test records](https://github.com/hibi89/AXI/blob/f472a4f4187a42b17704ae3897051957655defd2/STATUS.md) cover consistency and recovery.
+
+**Open question** · Can reuse reduce total compute on unfamiliar projects at the same quality, including the cost of discovering and checking the original solution? A controlled model comparison is still pending.
+
+**Scope** · These are independent prototypes and controlled experiments with synthetic data. I use ChatGPT and Codex for implementation and debugging. The figures describe test runs.
+
+<details>
+<summary>More projects and freelance services</summary>
 
 ## What I can build for you
 
@@ -28,20 +54,10 @@ In [TRACEBACK](https://github.com/hibi89/SOVIA-TRACEBACK), I used Sentry to trac
 | An agent wants to act on an outdated approval | A check that sends changed requests back for review | [Try ActionGate](https://il-labs.pages.dev/control/) |
 | A booking update could invite someone to a cancelled class | A replay tool that finds a shortest failing subsequence in a booking scenario | [Try KEEPWORD](https://keepword-studio.amplify.app/) · [Code](https://github.com/hibi89/AWS-Amplify-Your-Ideas-2026-2027) |
 
-## Recent experiments
-
-**[TWIN](https://github.com/hibi89/SOVIA-TWIN) · Why was a ₩20,000 return worth only ₩17,000?**  
-I tested three shipping rules across 37 synthetic return scenarios. The original rule underpaid in 26 cases. The proposed rule underpaid in none. [Watch the 54-second investigation](https://youtu.be/k8YSueAgh94) · [Compare the runs](https://github.com/hibi89/SOVIA-TWIN/blob/main/receipt.json)
-
 **[ONE QUESTION](https://github.com/hibi89/Future-AGI-Hacks-2026-2027) · How much should a customer have to repeat?**  
 A support agent checks which speaker already has a replacement on the way. Across 72 synthetic cases, the adaptive policy asked 166 fewer questions than a fixed script and made 42 more record reads. [Watch the walkthrough](https://youtu.be/r8jmOqUeifs)
 
-These are independent demos and controlled tests with synthetic inputs. The numbers describe test runs. I use ChatGPT and Codex for implementation and debugging, and verify outcomes against the expected records.
-
-<details>
-<summary>More work · voice, Jira, data and interactive apps</summary>
-
-- [Second Count](https://github.com/hibi89/second-count-voice) · A simulated Twilio call where correcting a quantity invalidates the previous proposal.
+- [Second Count](https://github.com/hibi89/Twilio-Voice-AI-Hackathon-2027/tree/work/january/voice) · A caller corrects an order. A late “yes” must not approve the new version. Offline rehearsal only. [Earlier prototype](https://github.com/hibi89/second-count-voice)
 - [HAE TrustFlow for Jira](https://devpost.com/software/hae-trustflow) · Find the reviews affected by a changed test result. [84-second video](https://www.youtube.com/watch?v=qrVIldPMJK8) · [Code](https://github.com/hibi89/Atlassian_Codegeist2026)
 - [AFTERIMAGE](https://github.com/hibi89/Diagrid-Advent-of-Workflow-2026/blob/main/REPORT.md) · Distinguish a duplicate shipment from a repeated observation.
 - [CITYFIT](https://github.com/hibi89/Kaggle-GovTech-Match-AI-Hackathon-2026-2027) · Test what happens when a city needs 201 reports and a free pilot covers 200.
@@ -56,9 +72,9 @@ These are independent demos and controlled tests with synthetic inputs. The numb
 
 ## 한국어
 
-**이해인 · IL LABS**　국내외 프리랜서 프로젝트를 받고 있습니다.
+**이해인 · IL LABS**　AI 시스템 설계와 에이전트 신뢰성을 연구합니다. 부산을 기반으로 국내외 개발 직무와 프리랜서 프로젝트에 열려 있습니다.
 
-같은 주문이 두 번 들어오거나, 반품한 수량이 청구서에 그대로 남거나, 승인 후에 요청 내용이 바뀌는 문제를 다룹니다. 현재 쓰는 도구와 오류 사례 한 가지, 원하는 처리 결과를 알려주세요. 실제 고객 자료 없이 가상 예시로 시작할 수 있습니다.
+도구 호출이 끊겼을 때 중복 주문을 어떻게 막을지, 승인 뒤에 요청이 바뀌면 어디서 실행을 멈출지 설계하고 실험합니다. [COUNT ONCE](https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/)에서는 합계가 그대로인 주문에서도 확인이 필요한 공급사를 가려냅니다. [SMAX 검증 기록](https://github.com/hibi89/SMAX/blob/cdefd717bdfe0aecd674828c38818fc497927d39/docs/autonomy/orders/VERIFY.md)에는 작업 중단 후 재처리 범위를 확인한 과정이 담겨 있습니다.
 
 [프로젝트 문의](https://il-labs.pages.dev/#contact) · [업무 도구 체험](https://il-labs.pages.dev/#work) · [전체 작업 이력](https://hibi89.github.io/backend.html#history)
 
