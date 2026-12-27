@@ -7,7 +7,7 @@
 
 I build tools that help teams catch duplicate orders, explain invoice discrepancies, and decide when an AI agent needs human approval.
 
-**[Discuss a project](https://il-labs.pages.dev/en/#contact)** · [LinkedIn](https://www.linkedin.com/in/haein-lee-68ab97456/) · [Try the demos](https://il-labs.pages.dev/en/) · [9 badges](#badges) · [한국어](#한국어)
+**[Discuss a project](https://il-labs.pages.dev/en/#contact)** · [LinkedIn](https://www.linkedin.com/in/haein-lee-68ab97456/) · [Try the demos](https://il-labs.pages.dev/en/) · [10 badges](#badges) · [한국어](#한국어)
 
 <br clear="right" />
 
@@ -70,6 +70,15 @@ These are independent demos and controlled tests with synthetic inputs. The numb
 Built 12 workflows with Python and Dapr. [Passed all 12 challenges](https://github.com/diagrid-labs/advent-of-workflow-leaderboard#standings).
 
 [Final challenge](https://github.com/hibi89/advent-of-workflow/tree/main/challenge-12) · [Reviewer feedback](https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues/131#issuecomment-8096034494) · [Issuance record](https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues/131#issuecomment-8096035259)
+
+<br clear="left" />
+
+<a href="badges/tau/Ready-for-2027.png"><img align="left" width="88" height="88" src="badges/tau/Ready-for-2027.png" alt="Test Automation University · Ready for 2027" /></a>
+
+**Test Automation University · Ready for 2027**<br>
+[Building Custom MCP Servers for Quality Engineering](https://testautomationu.applitools.com/certificate/?id=4ac1cfea) · [Playwright & Agentic AI](https://testautomationu.applitools.com/certificate/?id=1bac5898)
+
+An AI assistant answered and submitted the quizzes for both courses on my behalf. [View certificate images](badges/tau/)
 
 <br clear="left" />
 
