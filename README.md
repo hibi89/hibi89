@@ -80,6 +80,10 @@ A support agent checks which speaker already has a replacement on the way. Acros
 
 ## Badges
 
+[![DEV Community · Author Debut](https://img.shields.io/badge/DEV%20Community-Author%20Debut-6d28d9?logo=devdotto)](https://dev.to/)
+
+Earned for publishing my first development post on DEV Community.
+
 <a href="https://www.holopin.io/userbadge/cmy4l7ilx0001l208ro1msjiv"><img align="left" width="88" height="88" src="https://raw.githubusercontent.com/diagrid-labs/advent-of-workflow-leaderboard/71b2ba93a8a38e8823a445c2f9f4258d1711c089/diagrid-advent-of-workflow-2026-small.png" alt="Diagrid Advent of Workflow 2026 · Holopin · 12/12" /></a>
 
 **Diagrid · Advent of Workflow 2026**  
