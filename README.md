@@ -104,22 +104,29 @@ An AI assistant answered and submitted the quizzes for both courses on my behalf
 
 <br clear="left" />
 
-<details>
-<summary>View 4 Kaggle badges and 4 Devpost achievements</summary>
-
-### Kaggle
+### Kaggle · 9 badges
 
 <p>
-  <a href="https://www.kaggle.com/progression/badges"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fb05e17f63f2eead904a1f04d05bb51a6%2FBadge.svg?generation=1727458564383731&amp;alt=media" width="48" height="48" alt="Kaggle · Competitor" title="Kaggle · Competitor" /></a>
-  <a href="https://www.kaggle.com/progression/badges"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F09e1f99bdf3222934ad7769409ec3f6d%2FBadge-26.svg?generation=1727468059623106&amp;alt=media" width="48" height="48" alt="Kaggle · Python Coder" title="Kaggle · Python Coder" /></a>
-  <a href="https://www.kaggle.com/progression/badges"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F1e4546d427340e1495b9ee02261e2dc6%2FBadge-34.svg?generation=1727468126171650&amp;alt=media" width="48" height="48" alt="Kaggle · Code Uploader" title="Kaggle · Code Uploader" /></a>
-  <a href="https://www.kaggle.com/progression/badges"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F10489106%2F8235ef48b7e37d36d6e081d112f303de%2FBadge-62.svg?generation=1758039755687969&amp;alt=media" width="48" height="48" alt="Kaggle Community Member" title="Kaggle Community Member" /></a>
+  <a href="https://www.kaggle.com/illabshibi89"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fb05e17f63f2eead904a1f04d05bb51a6%2FBadge.svg?generation=1727458564383731&amp;alt=media" width="48" height="48" alt="Kaggle · Competitor" title="Kaggle · Competitor" /></a>
+  <a href="https://www.kaggle.com/illabshibi89"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F33a465e5bfb87721b4d97d899c717eb4%2FBadge-3.svg?generation=1727462497490072&amp;alt=media" width="48" height="48" alt="Kaggle · Research Competitor" title="Kaggle · Research Competitor" /></a>
+  <a href="https://www.kaggle.com/illabshibi89"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F08aa345b8928ae96e21ee3586021500e%2FBadge-8.svg?generation=1727462754402917&amp;alt=media" width="48" height="48" alt="Kaggle · Code Submitter" title="Kaggle · Code Submitter" /></a>
+  <a href="https://www.kaggle.com/illabshibi89"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F09e1f99bdf3222934ad7769409ec3f6d%2FBadge-26.svg?generation=1727468059623106&amp;alt=media" width="48" height="48" alt="Kaggle · Python Coder" title="Kaggle · Python Coder" /></a>
+  <a href="https://www.kaggle.com/illabshibi89"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F1e4546d427340e1495b9ee02261e2dc6%2FBadge-34.svg?generation=1727468126171650&amp;alt=media" width="48" height="48" alt="Kaggle · Code Uploader" title="Kaggle · Code Uploader" /></a>
+  <a href="https://www.kaggle.com/illabshibi89"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F7567026dd0c594f1193b49a98a976056%2FBadge-35.svg?generation=1727468213893504&amp;alt=media" width="48" height="48" alt="Kaggle · Code Forker" title="Kaggle · Code Forker" /></a>
+  <a href="https://www.kaggle.com/illabshibi89"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F2df508502fba7fc8937f3847e46b8ec4%2FBadge-29.svg?generation=1727468233931525&amp;alt=media" width="48" height="48" alt="Kaggle · Notebook Modeler" title="Kaggle · Notebook Modeler" /></a>
+  <a href="https://www.kaggle.com/illabshibi89"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Feb028e2f7e6b3e2bef2b3682f6919224%2FBadge-25.svg?generation=1727468044501552&amp;alt=media" width="48" height="48" alt="Kaggle · Competition Modeler" title="Kaggle · Competition Modeler" /></a>
+  <a href="https://www.kaggle.com/illabshibi89"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F10489106%2F8235ef48b7e37d36d6e081d112f303de%2FBadge-62.svg?generation=1758039755687969&amp;alt=media" width="48" height="48" alt="Kaggle Community Member" title="Kaggle Community Member" /></a>
 </p>
 
-**Competitor** · **Python Coder** · **Code Uploader** · **Kaggle Community Member**  
+Competitor · Research Competitor · Code Submitter<br>
+Python Coder · Code Uploader · Code Forker · Notebook Modeler · Competition Modeler · Kaggle Community Member
+
 Activity badges for participation and notebook work. [Kaggle profile](https://www.kaggle.com/illabshibi89)
 
 [Badge criteria](https://www.kaggle.com/progression/badges) · [CITYFIT notebook](https://github.com/hibi89/Kaggle-GovTech-Match-AI-Hackathon-2026-2027/blob/main/CITYFIT.ipynb) · [Same Spot notebook](https://github.com/hibi89/PetFinder.my-AI-Fur-Good-2026-2027/blob/main/Same-Spot.ipynb)
+
+<details>
+<summary>View 4 Devpost achievements</summary>
 
 ### Devpost
 
