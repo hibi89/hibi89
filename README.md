@@ -13,6 +13,8 @@ I design and test workflows for AI agents. I study what happens when a tool time
 
 ## Count Once · Would you sign for 100 laptops?
 
+<a href="https://hibi89.github.io/Cognizant-Open-Agentic-Web-2027/"><img align="right" width="116" height="116" src="./open-agentic-web-challenge-participant-badge.png" alt="Open Agentic Web Challenge participant · Try Count Once" /></a>
+
 Move laptop **035** from supplier A to B on the working copy. The total stays at 100. Every serial appears once. The receiving clerk still needs to know whose paperwork changed.
 
 | Component | Decision |
